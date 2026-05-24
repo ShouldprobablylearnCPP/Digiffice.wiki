@@ -1,0 +1,32 @@
+# Current Testing Results
+
+## Digiffice Allnote
+
+### General
+
+21/04/2026:
+
+| Metric | Digiffice Allnote (Note-Taker) | Industry Standard |
+| :--- | :--- | :--- |
+| **Boot from Search Bar** | < 0.5 seconds | ~1.5 seconds - 3.0 seconds |
+| **RAM Usage (idle)** | ~30MB | ~80-90MB |
+| **RAM Usage (imported image)** | ~65-70MB (~90MB if also including homepage RAM usage) | ~100MB |
+| **Install Size** | ~20MB | 500MB - 2GB |
+| **File size (~100 words text)** | ~0.9KB (.dgan) | ~4.2KB (.onepkg) |
+| **File size (1080p image)** | ~420KB (.dgan) | ~640KB (.onepkg) |
+
+Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
+
+### File Writing/Reading
+
+29/04/2026:
+
+Partial file reading - reads header and structure of default file (1 chapter, 1 page) in 0.1-0.2 seconds. File size ~0.8KB.
+
+Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
+
+24/05/2026:
+
+Full file reading - Read the header, structure and elements of a file (1 chapter, 1 page, 1 textbox) in ~0.2 seconds. File size 537 bytes (~0.5KB).
+
+Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
