@@ -5,7 +5,7 @@
 
 ### Bugs
 
-### Vulnerability
+### Vulnerabilites
 
 ### Testing Results
 * [Current Testing Results](https://github.com/ShouldProbablyLearnCPP/Digiffice/wiki/Current-Testing-Results)
