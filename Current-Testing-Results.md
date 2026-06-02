@@ -19,14 +19,20 @@ Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory,
 
 ### File Writing/Reading
 
-29/04/2026:
+**29/04/2026:**
 
-Partial file reading - reads header and structure of default file (1 chapter, 1 page) in 0.1-0.2 seconds. File size ~0.8KB.
+Partial file reading - reads header and structure of default DGAN file (1 chapter, 1 page) in 0.1-0.2 seconds. File size ~0.8KB.
 
 Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
 
-24/05/2026:
+**24/05/2026:**
 
-Full file reading - Read the header, structure and elements of a file (1 chapter, 1 page, 1 textbox) in ~0.2 seconds. File size 537 bytes (~0.5KB).
+Full file reading - Read the header, structure and elements of a DGAN file (1 chapter, 1 page, 1 textbox) in ~0.2 seconds. File size 537 bytes (~0.5KB).
+
+Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
+
+**1/06/2026:**
+
+Full file reading - Read the header, structure and elements of a DGAN file (1 chapter, 1 page, 1 textbox, 1 JPEG image (~42.1KB)) in 0.25-0.3 seconds. File size ~37.1KB.
 
 Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
