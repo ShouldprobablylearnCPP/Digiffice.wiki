@@ -4,7 +4,7 @@
 ***
 
 ### FAQs
-* [FAQs](https://github.com/ShouldProbablyLearnCPP/Digiffice/wiki/FAQs)
+* [FAQs](https://github.com/ShouldProbablyLearnCPP/Digiffice/wiki/FAQ)
 
 ***
 
