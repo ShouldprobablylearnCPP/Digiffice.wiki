@@ -3,8 +3,8 @@
 
 ***
 
-### FAQ
-
+### FAQs
+* [FAQs](https://github.com/ShouldProbablyLearnCPP/Digiffice/wiki/FAQs)
 
 ***
 
