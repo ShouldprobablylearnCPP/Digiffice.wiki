@@ -9,7 +9,7 @@ NOTE: These goals are not in any order (except for short vs long term)
 * Support for text formatting in the note-taker
 * Support for image dragging/resizing in the note-taker
 * More drawing features in note-taker
-* P2P Networking via WebRTC
+* P2P Networking
 * P2P Collaboration
 * Basic file editors (e.g .txt) in collaboration software
 * Client-Server Networking/Collaboration
