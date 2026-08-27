@@ -17,6 +17,10 @@
 
 Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
 
+27/08/2026:
+
+Install size of Digiffice is ~8.6MB, not including setup files. Setup.exe and DigifficeInstaller.msi equate to 12.3MB (Yes, the installer is actually bigger than the app itself).
+
 ### File Writing/Reading
 
 **29/04/2026:**
