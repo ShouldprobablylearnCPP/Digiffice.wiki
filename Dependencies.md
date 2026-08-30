@@ -1,0 +1,2 @@
+# Dependencies
+This page will contain the required dependencies for Digiffice. Dependencies may change, so this will be displaying the current version's dependencies, with a list beneath containing other recoded dependencies, even if they have been removed in newer versions.
