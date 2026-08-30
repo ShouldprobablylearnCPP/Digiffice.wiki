@@ -53,6 +53,8 @@ In my testing, I used my host computer and a virtual machine. If you look in the
 
 At this point the command system between peers is not finished, but when done will allow for synchronisation, collaboration and a simple chat system. I also plan to implement audio/video calling and image sending but I have not yet thought of how I will go about doing it. The image sending will probably be similar to how Allnote handles file writing/reading, and send the raw binary data. This method works perfectly fine for images, and I'm guessing will also work with audio, but video calling will be challenging because of the amount of data required to send.
 
+The host computer had a network speed of ~6-7MB/s download speed, and the virtual machine was slightly slower at ~5MB/s download speed
+
 # NOTES
 
 1: File writing/reading can use more CPU resources due to the use of brotli compression. Whilst it reduces file sizes, it is more complex than standard zip compression. Despite this, almost any CPU can perform these tasks quickly.
