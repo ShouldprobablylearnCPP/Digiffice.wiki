@@ -5,7 +5,7 @@
 
 ### How To Install
 * [DISCLAIMERS](https://github.com/ShouldprobablylearnCPP/Digiffice/wiki/Installation%E2%80%90Disclaimers)
-* [Dependencies]()
+* [Dependencies](https://github.com/ShouldprobablylearnCPP/Digiffice/wiki/Dependencies)
 * [Installing Pre-release Versions]()
 * [Installing The Latest Version]()
 
