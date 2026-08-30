@@ -40,3 +40,7 @@ Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory,
 Full file reading - Read the header, structure and elements of a DGAN file (1 chapter, 1 page, 1 textbox, 1 JPEG image (~42.1KB)) in 0.25-0.3 seconds. File size ~37.1KB.
 
 Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
+
+## NOTES
+
+1: File writing/reading can use more CPU resources due to the use of brotli compression. Whilst it reduces file sizes, it is more complex than standard zip compression. Despite this, almost any CPU can perform these tasks quickly.
