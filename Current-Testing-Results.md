@@ -41,6 +41,20 @@ Full file reading - Read the header, structure and elements of a DGAN file (1 ch
 
 Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
 
-## NOTES
+## Digiffice Peercompute
+
+### Establishing connections
+
+**24/08/2026:**
+
+Using TCP/IPv4, a connection between 2 instances of Peercompute can be established very quickly.
+
+In my testing, I used my host computer and a virtual machine. If you look in the code (specifically P2PNode.cs) you can find the connection code - it is very basic and not at all the final framework, which will pull the information from the database. In my test the connection was established by the virtual machine. I inputed the required information and immediately it began to transfer information. The only concern with this currently is that the VM doesn't respond to the host if the host establishes the connection. I'm guesing this is to do with NAT, so I may need to implement NAT traversal, depending on future testing results.
+
+At this point the command system between peers is not finished, but when done will allow for synchronisation, collaboration and a simple chat system. I also plan to implement audio/video calling and image sending but I have not yet thought of how I will go about doing it. The image sending will probably be similar to how Allnote handles file writing/reading, and send the raw binary data. This method works perfectly fine for images, and I'm guessing will also work with audio, but video calling will be challenging because of the amount of data required to send.
+
+# NOTES
 
 1: File writing/reading can use more CPU resources due to the use of brotli compression. Whilst it reduces file sizes, it is more complex than standard zip compression. Despite this, almost any CPU can perform these tasks quickly.
+
+2: Due to the interop structure, the first instance of WPF will take a few seconds to initiate, but once it is intiated causes no extra issues.
