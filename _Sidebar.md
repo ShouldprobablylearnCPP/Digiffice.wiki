@@ -19,6 +19,8 @@
 ## **Bugs/Vulnerabilities**
 
 ### Bugs
+* [Classification](https://github.com/ShouldprobablylearnCPP/Digiffice/wiki/Bug-Classification)
+* [Bug List](https://github.com/ShouldprobablylearnCPP/Digiffice/wiki/Bugs)
 
 ### Vulnerabilites
 
