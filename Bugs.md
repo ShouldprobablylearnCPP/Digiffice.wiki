@@ -14,6 +14,9 @@ This is a bug that causes memory leaks. This seems to have started in recent bui
 Update 21/9/2026:
 The root of the issue has been identified - when calling Control.controls.clear() the controls are not disposed of, leading to residual memory usage. This has also brought to light the high memory usage for certain controls, so later down the line (likely beta) that is something that needs to be considered.
 
+Update 22/9/2026:
+The root has been unidentified. This is going to take a while.
+
 Origin: Allnote.
 
 Last update: 21/9/2026.
