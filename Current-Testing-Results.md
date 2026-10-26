@@ -8,7 +8,7 @@
 
 | Metric | Digiffice Allnote (Note-Taker) | Industry Standard |
 | :--- | :--- | :--- |
-| **Boot from Search Bar** | < 0.5 seconds | ~1.5 seconds - 3.0 seconds |
+| **Boot from Homepage** | < 0.5 seconds | ~1.5 seconds - 3.0 seconds |
 | **RAM Usage (idle)** | ~30MB | ~80-90MB |
 | **RAM Usage (imported image)** | ~65-70MB (~90MB if also including homepage RAM usage) | ~100MB |
 | **Install Size** | ~20MB | 500MB - 2GB |
@@ -19,7 +19,16 @@ Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory,
 
 27/08/2026:
 
-Install size of Digiffice is ~8.6MB, not including setup files. Setup.exe and DigifficeInstaller.msi equate to 12.3MB (Yes, the installer is actually bigger than the app itself).
+Install size of Digiffice is ~8.6MB, not including setup files. Setup.exe and DigifficeInstaller.msi equate to 12.3M.
+
+26/10/2026:
+
+* Install size is now roughly 9MB, with the Installer being about 12MB.
+* DGAN files are the same size.
+* Memory is difficult to measure, but it is about 100-110MB of RAM on a 720p image, and can be anywhere between 110MB-150MB using a 1080p image. This is an increase, however, usage does decrease overtime, especially when idle. This is because of how .NET's garbage collector behaves. Despite this, after a little bit of usage, memory stays fairly stable. If you compare to Microsoft OneNote, it actually uses less memory - using the same test, Microsoft OneNote uses ~190MB of RAM.
+* Performance has taken a minor hit - optimisations will come.
+
+Specs of tested computer: Ryzen 7 5700X (8 cores, 16 threads), 32GB DDR4 Memory, Nvidia RTX 3060, Tested on Windows 11
 
 ### File Writing/Reading
 
